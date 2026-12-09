@@ -1,0 +1,19 @@
+#pragma once
+#include <cstddef>
+#include <vector>
+
+class Matrix{
+    
+    public:
+
+        double at(std::size_t row, std::size_t col) const;
+        void set(std::size_t row, std::size_t col, double value);
+
+
+        Matrix(std::size_t rows, std::size_t cols);
+    
+        private:
+        std::size_t rows_;
+        std::size_t cols_;
+        std::vector<double> data_;
+};

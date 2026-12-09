@@ -1,0 +1,3 @@
+/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles/MatrixLab.dir
+/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles/edit_cache.dir
+/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles/rebuild_cache.dir
