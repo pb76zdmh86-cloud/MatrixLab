@@ -29,3 +29,18 @@ void Matrix::set(std::size_t row, std::size_t col, double value)
          data_[index] = value;
     }
 }
+
+Matrix Matrix::add(const Matrix& other) const
+{
+    if (rows_ != other.rows_ || cols_ != other.cols_) {
+        throw std::invalid_argument("Matrix sizes must match");
+    }
+
+    Matrix result(rows_, cols_);
+
+    for (std::size_t index = 0; index < data_.size(); ++index) {
+        result.data_[index] = data_[index] + other.data_[index];
+    }
+
+    return result;
+}
