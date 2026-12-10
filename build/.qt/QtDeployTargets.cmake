@@ -1,3 +1,7 @@
-set(__QT_DEPLOY_TARGETS "MatrixLab")
+set(__QT_DEPLOY_TARGETS "MatrixLab;MatrixCore;MatrixTests")
 set(__QT_DEPLOY_TARGET_MatrixLab_FILE "/Users/alexbelov/Downloads/проекты/MatrixLab/build/MatrixLab")
 set(__QT_DEPLOY_TARGET_MatrixLab_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_MatrixCore_FILE "/Users/alexbelov/Downloads/проекты/MatrixLab/build/libMatrixCore.a")
+set(__QT_DEPLOY_TARGET_MatrixCore_TYPE STATIC_LIBRARY)
+set(__QT_DEPLOY_TARGET_MatrixTests_FILE "/Users/alexbelov/Downloads/проекты/MatrixLab/build/MatrixTests")
+set(__QT_DEPLOY_TARGET_MatrixTests_TYPE EXECUTABLE)

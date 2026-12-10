@@ -64,10 +64,14 @@ CMAKE_BINARY_DIR = /Users/alexbelov/Downloads/проекты/MatrixLab/build
 
 # The main recursive "all" target.
 all: CMakeFiles/MatrixLab.dir/all
+all: CMakeFiles/MatrixCore.dir/all
+all: CMakeFiles/MatrixTests.dir/all
 .PHONY : all
 
 # The main recursive "codegen" target.
 codegen: CMakeFiles/MatrixLab.dir/codegen
+codegen: CMakeFiles/MatrixCore.dir/codegen
+codegen: CMakeFiles/MatrixTests.dir/codegen
 .PHONY : codegen
 
 # The main recursive "preinstall" target.
@@ -76,6 +80,8 @@ preinstall:
 
 # The main recursive "clean" target.
 clean: CMakeFiles/MatrixLab.dir/clean
+clean: CMakeFiles/MatrixCore.dir/clean
+clean: CMakeFiles/MatrixTests.dir/clean
 .PHONY : clean
 
 #=============================================================================
@@ -85,7 +91,7 @@ clean: CMakeFiles/MatrixLab.dir/clean
 CMakeFiles/MatrixLab.dir/all:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixLab.dir/build.make CMakeFiles/MatrixLab.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixLab.dir/build.make CMakeFiles/MatrixLab.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=1,2 "Built target MatrixLab"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=3,4 "Built target MatrixLab"
 .PHONY : CMakeFiles/MatrixLab.dir/all
 
 # Build rule for subdir invocation for target.
@@ -102,13 +108,77 @@ MatrixLab: CMakeFiles/MatrixLab.dir/rule
 # codegen rule for target.
 CMakeFiles/MatrixLab.dir/codegen:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixLab.dir/build.make CMakeFiles/MatrixLab.dir/codegen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=1,2 "Finished codegen for target MatrixLab"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=3,4 "Finished codegen for target MatrixLab"
 .PHONY : CMakeFiles/MatrixLab.dir/codegen
 
 # clean rule for target.
 CMakeFiles/MatrixLab.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixLab.dir/build.make CMakeFiles/MatrixLab.dir/clean
 .PHONY : CMakeFiles/MatrixLab.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/MatrixCore.dir
+
+# All Build rule for target.
+CMakeFiles/MatrixCore.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=1,2 "Built target MatrixCore"
+.PHONY : CMakeFiles/MatrixCore.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/MatrixCore.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles 2
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/MatrixCore.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles 0
+.PHONY : CMakeFiles/MatrixCore.dir/rule
+
+# Convenience name for target.
+MatrixCore: CMakeFiles/MatrixCore.dir/rule
+.PHONY : MatrixCore
+
+# codegen rule for target.
+CMakeFiles/MatrixCore.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=1,2 "Finished codegen for target MatrixCore"
+.PHONY : CMakeFiles/MatrixCore.dir/codegen
+
+# clean rule for target.
+CMakeFiles/MatrixCore.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/clean
+.PHONY : CMakeFiles/MatrixCore.dir/clean
+
+#=============================================================================
+# Target rules for target CMakeFiles/MatrixTests.dir
+
+# All Build rule for target.
+CMakeFiles/MatrixTests.dir/all: CMakeFiles/MatrixCore.dir/all
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=5,6 "Built target MatrixTests"
+.PHONY : CMakeFiles/MatrixTests.dir/all
+
+# Build rule for subdir invocation for target.
+CMakeFiles/MatrixTests.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles 4
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/MatrixTests.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles 0
+.PHONY : CMakeFiles/MatrixTests.dir/rule
+
+# Convenience name for target.
+MatrixTests: CMakeFiles/MatrixTests.dir/rule
+.PHONY : MatrixTests
+
+# codegen rule for target.
+CMakeFiles/MatrixTests.dir/codegen:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/codegen
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=5,6 "Finished codegen for target MatrixTests"
+.PHONY : CMakeFiles/MatrixTests.dir/codegen
+
+# clean rule for target.
+CMakeFiles/MatrixTests.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/clean
+.PHONY : CMakeFiles/MatrixTests.dir/clean
 
 #=============================================================================
 # Targets to build the dependencies of tests.

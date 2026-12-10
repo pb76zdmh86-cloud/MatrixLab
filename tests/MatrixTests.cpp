@@ -1,5 +1,6 @@
 #include "Matrix.h"
 #include <cassert>
+#include <stdexcept>
 
 int main()
 {
@@ -20,5 +21,38 @@ int main()
     const Matrix sum = a.add(b);
     assert(sum.at(0,0)==6.0);
     assert(sum.at(0,1)==8.0);
+
+    const Matrix subtract = a.subtract(b);
+    assert(subtract.at(0,0)==-2.0);
+    assert(subtract.at(0,1)==-2.0);
+
+    const Matrix scale = a.scale(-2.0);
+    assert(scale.at(0,0)==-4.0);
+    assert(scale.at(0,1)==-6.0);
+
+    const Matrix transposed = a.transpose();
+    assert(transposed.at(0, 0)==2.0);
+    assert(transposed.at(1, 0)==3.0);
+
+    Matrix right(2, 2);
+    right.set(0, 0, 4.0);
+    right.set(0, 1, 1.0);
+    right.set(1, 0, 5.0);
+    right.set(1, 1, 2.0);
+
+    const Matrix product = a.multiply(right);
+    assert(product.at(0, 0) == 23.0);
+    assert(product.at(0, 1) == 8.0);
+
+    const Matrix wrongShape(2, 1);
+    bool rejected = false;
+
+    try {
+        a.add(wrongShape);
+        } catch (const std::invalid_argument&) {
+     rejected = true;
+    }
+
+    assert(rejected);
 
 }

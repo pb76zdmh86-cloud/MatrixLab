@@ -130,12 +130,62 @@ MatrixLab/fast:
 .PHONY : MatrixLab/fast
 
 #=============================================================================
+# Target rules for targets named MatrixCore
+
+# Build rule for target.
+MatrixCore: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 MatrixCore
+.PHONY : MatrixCore
+
+# fast build rule for target.
+MatrixCore/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/build
+.PHONY : MatrixCore/fast
+
+#=============================================================================
+# Target rules for targets named MatrixTests
+
+# Build rule for target.
+MatrixTests: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 MatrixTests
+.PHONY : MatrixTests
+
+# fast build rule for target.
+MatrixTests/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/build
+.PHONY : MatrixTests/fast
+
+#=============================================================================
 # Convenience rules to build test dependencies.
 
 # Build the dependencies of a test.
 test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_prep/all
 .PHONY : test_prep/all
+
+Matrix.o: Matrix.cpp.o
+.PHONY : Matrix.o
+
+# target to build an object file
+Matrix.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/Matrix.cpp.o
+.PHONY : Matrix.cpp.o
+
+Matrix.i: Matrix.cpp.i
+.PHONY : Matrix.i
+
+# target to preprocess a source file
+Matrix.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/Matrix.cpp.i
+.PHONY : Matrix.cpp.i
+
+Matrix.s: Matrix.cpp.s
+.PHONY : Matrix.s
+
+# target to generate assembly for a file
+Matrix.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/Matrix.cpp.s
+.PHONY : Matrix.cpp.s
 
 main.o: main.cpp.o
 .PHONY : main.o
@@ -161,6 +211,30 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixLab.dir/build.make CMakeFiles/MatrixLab.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+tests/MatrixTests.o: tests/MatrixTests.cpp.o
+.PHONY : tests/MatrixTests.o
+
+# target to build an object file
+tests/MatrixTests.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/tests/MatrixTests.cpp.o
+.PHONY : tests/MatrixTests.cpp.o
+
+tests/MatrixTests.i: tests/MatrixTests.cpp.i
+.PHONY : tests/MatrixTests.i
+
+# target to preprocess a source file
+tests/MatrixTests.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/tests/MatrixTests.cpp.i
+.PHONY : tests/MatrixTests.cpp.i
+
+tests/MatrixTests.s: tests/MatrixTests.cpp.s
+.PHONY : tests/MatrixTests.s
+
+# target to generate assembly for a file
+tests/MatrixTests.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixTests.dir/build.make CMakeFiles/MatrixTests.dir/tests/MatrixTests.cpp.s
+.PHONY : tests/MatrixTests.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -169,10 +243,18 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... MatrixCore"
 	@echo "... MatrixLab"
+	@echo "... MatrixTests"
+	@echo "... Matrix.o"
+	@echo "... Matrix.i"
+	@echo "... Matrix.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"
+	@echo "... tests/MatrixTests.o"
+	@echo "... tests/MatrixTests.i"
+	@echo "... tests/MatrixTests.s"
 .PHONY : help
 
 

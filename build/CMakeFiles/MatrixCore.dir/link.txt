@@ -1,0 +1,2 @@
+/usr/bin/ar qc libMatrixCore.a CMakeFiles/MatrixCore.dir/Matrix.cpp.o
+/usr/bin/ranlib libMatrixCore.a
