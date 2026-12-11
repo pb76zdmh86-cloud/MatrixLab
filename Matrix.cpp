@@ -122,3 +122,13 @@ void Matrix::swapRows(std::size_t first, std::size_t  second)
     }
 
 }
+
+std::size_t Matrix::rows() const
+{
+    return rows_;
+}
+
+std::size_t Matrix::cols() const
+{
+    return cols_;
+}   

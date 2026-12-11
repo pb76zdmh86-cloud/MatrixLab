@@ -6,7 +6,5 @@ CXX_DEFINES = -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB
 
 CXX_INCLUDES = -isystem /opt/homebrew/opt/qtbase/include/QtWidgets -iframework /opt/homebrew/opt/qtbase/lib -isystem /opt/homebrew/opt/qtbase/include/QtCore -isystem /opt/homebrew/opt/qtbase/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qtbase/include/QtGui
 
-CXX_FLAGSarm64 = -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qtbase/include
-
-CXX_FLAGS = -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qtbase/include
+CXX_FLAGS = -std=gnu++17 -idirafter /opt/homebrew/opt/qtbase/include
 

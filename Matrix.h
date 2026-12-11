@@ -14,6 +14,8 @@ class Matrix{
         Matrix transpose() const;
         Matrix multiply(const Matrix& other) const;
         void swapRows(std::size_t first, std::size_t second);
+        std::size_t rows() const;
+        std::size_t cols() const;
 
 
         Matrix(std::size_t rows, std::size_t cols);

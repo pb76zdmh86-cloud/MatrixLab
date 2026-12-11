@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o"
+  "CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o.d"
   "CMakeFiles/MatrixCore.dir/Matrix.cpp.o"
   "CMakeFiles/MatrixCore.dir/Matrix.cpp.o.d"
   "libMatrixCore.a"

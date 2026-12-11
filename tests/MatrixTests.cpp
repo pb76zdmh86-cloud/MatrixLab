@@ -1,5 +1,7 @@
 #include "Matrix.h"
+#include "LinearSystemSolver.h"
 #include <cassert>
+#include <cmath>
 #include <stdexcept>
 
 int main()
@@ -54,5 +56,17 @@ int main()
     }
 
     assert(rejected);
+
+    Matrix coefficients(2, 2);
+    coefficients.set(0, 0, 1.0);
+    coefficients.set(0, 1, 2.0);
+    coefficients.set(1, 0, 2.0);
+    coefficients.set(1, 1, 3.0);
+
+    const std::vector<double> solution = solve(coefficients, {5.0, 8.0});
+
+    assert(solution.size() == 2);
+    assert(std::fabs(solution[0] - 1.0) < 1e-12);
+    assert(std::fabs(solution[1] - 2.0) < 1e-12);
 
 }

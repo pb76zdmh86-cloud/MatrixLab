@@ -86,17 +86,33 @@ CMakeFiles/MatrixCore.dir/Matrix.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MatrixCore.dir/Matrix.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alexbelov/Downloads/проекты/MatrixLab/Matrix.cpp -o CMakeFiles/MatrixCore.dir/Matrix.cpp.s
 
+CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o: CMakeFiles/MatrixCore.dir/flags.make
+CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o: /Users/alexbelov/Downloads/проекты/MatrixLab/LinearSystemSolver.cpp
+CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o: CMakeFiles/MatrixCore.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o -MF CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o.d -o CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/LinearSystemSolver.cpp
+
+CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /Users/alexbelov/Downloads/проекты/MatrixLab/LinearSystemSolver.cpp > CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.i
+
+CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /Users/alexbelov/Downloads/проекты/MatrixLab/LinearSystemSolver.cpp -o CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.s
+
 # Object files for target MatrixCore
 MatrixCore_OBJECTS = \
-"CMakeFiles/MatrixCore.dir/Matrix.cpp.o"
+"CMakeFiles/MatrixCore.dir/Matrix.cpp.o" \
+"CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o"
 
 # External object files for target MatrixCore
 MatrixCore_EXTERNAL_OBJECTS =
 
 libMatrixCore.a: CMakeFiles/MatrixCore.dir/Matrix.cpp.o
+libMatrixCore.a: CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o
 libMatrixCore.a: CMakeFiles/MatrixCore.dir/build.make
 libMatrixCore.a: CMakeFiles/MatrixCore.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Linking CXX static library libMatrixCore.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/Users/alexbelov/Downloads/проекты/MatrixLab/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX static library libMatrixCore.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/MatrixCore.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/MatrixCore.dir/link.txt --verbose=$(VERBOSE)
 

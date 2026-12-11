@@ -1,19 +1,25 @@
 [
 {
   "directory": "/Users/alexbelov/Downloads/проекты/MatrixLab/build",
-  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -isystem /opt/homebrew/opt/qtbase/include/QtWidgets -iframework /opt/homebrew/opt/qtbase/lib -isystem /opt/homebrew/opt/qtbase/include/QtCore -isystem /opt/homebrew/opt/qtbase/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qtbase/include/QtGui -std=gnu++17 -arch arm64 -idirafter /opt/homebrew/opt/qtbase/include -o CMakeFiles/MatrixLab.dir/main.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/main.cpp",
+  "command": "/usr/bin/c++ -DQT_CORE_LIB -DQT_GUI_LIB -DQT_NO_DEBUG -DQT_WIDGETS_LIB -isystem /opt/homebrew/opt/qtbase/include/QtWidgets -iframework /opt/homebrew/opt/qtbase/lib -isystem /opt/homebrew/opt/qtbase/include/QtCore -isystem /opt/homebrew/opt/qtbase/share/qt/mkspecs/macx-clang -isystem /opt/homebrew/opt/qtbase/include/QtGui -std=gnu++17 -idirafter /opt/homebrew/opt/qtbase/include -o CMakeFiles/MatrixLab.dir/main.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/main.cpp",
   "file": "/Users/alexbelov/Downloads/проекты/MatrixLab/main.cpp",
   "output": "CMakeFiles/MatrixLab.dir/main.cpp.o"
 },
 {
   "directory": "/Users/alexbelov/Downloads/проекты/MatrixLab/build",
-  "command": "/usr/bin/c++  -I/Users/alexbelov/Downloads/проекты/MatrixLab -std=gnu++17 -arch arm64 -o CMakeFiles/MatrixCore.dir/Matrix.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/Matrix.cpp",
+  "command": "/usr/bin/c++  -I/Users/alexbelov/Downloads/проекты/MatrixLab -std=gnu++17 -o CMakeFiles/MatrixCore.dir/Matrix.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/Matrix.cpp",
   "file": "/Users/alexbelov/Downloads/проекты/MatrixLab/Matrix.cpp",
   "output": "CMakeFiles/MatrixCore.dir/Matrix.cpp.o"
 },
 {
   "directory": "/Users/alexbelov/Downloads/проекты/MatrixLab/build",
-  "command": "/usr/bin/c++  -I/Users/alexbelov/Downloads/проекты/MatrixLab -std=gnu++17 -arch arm64 -o CMakeFiles/MatrixTests.dir/tests/MatrixTests.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/tests/MatrixTests.cpp",
+  "command": "/usr/bin/c++  -I/Users/alexbelov/Downloads/проекты/MatrixLab -std=gnu++17 -o CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/LinearSystemSolver.cpp",
+  "file": "/Users/alexbelov/Downloads/проекты/MatrixLab/LinearSystemSolver.cpp",
+  "output": "CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o"
+},
+{
+  "directory": "/Users/alexbelov/Downloads/проекты/MatrixLab/build",
+  "command": "/usr/bin/c++  -I/Users/alexbelov/Downloads/проекты/MatrixLab -std=gnu++17 -o CMakeFiles/MatrixTests.dir/tests/MatrixTests.cpp.o -c /Users/alexbelov/Downloads/проекты/MatrixLab/tests/MatrixTests.cpp",
   "file": "/Users/alexbelov/Downloads/проекты/MatrixLab/tests/MatrixTests.cpp",
   "output": "CMakeFiles/MatrixTests.dir/tests/MatrixTests.cpp.o"
 }

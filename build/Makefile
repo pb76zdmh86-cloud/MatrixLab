@@ -163,6 +163,30 @@ test_prep/all: cmake_check_build_system
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_prep/all
 .PHONY : test_prep/all
 
+LinearSystemSolver.o: LinearSystemSolver.cpp.o
+.PHONY : LinearSystemSolver.o
+
+# target to build an object file
+LinearSystemSolver.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.o
+.PHONY : LinearSystemSolver.cpp.o
+
+LinearSystemSolver.i: LinearSystemSolver.cpp.i
+.PHONY : LinearSystemSolver.i
+
+# target to preprocess a source file
+LinearSystemSolver.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.i
+.PHONY : LinearSystemSolver.cpp.i
+
+LinearSystemSolver.s: LinearSystemSolver.cpp.s
+.PHONY : LinearSystemSolver.s
+
+# target to generate assembly for a file
+LinearSystemSolver.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/MatrixCore.dir/build.make CMakeFiles/MatrixCore.dir/LinearSystemSolver.cpp.s
+.PHONY : LinearSystemSolver.cpp.s
+
 Matrix.o: Matrix.cpp.o
 .PHONY : Matrix.o
 
@@ -246,6 +270,9 @@ help:
 	@echo "... MatrixCore"
 	@echo "... MatrixLab"
 	@echo "... MatrixTests"
+	@echo "... LinearSystemSolver.o"
+	@echo "... LinearSystemSolver.i"
+	@echo "... LinearSystemSolver.s"
 	@echo "... Matrix.o"
 	@echo "... Matrix.i"
 	@echo "... Matrix.s"
